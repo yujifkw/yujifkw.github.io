@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660">
+  <!-- Tensho Soft Vinyl Low-Poly Full-Body Mascot (Pose 2 for About Section, matching tensho_mascot_soft_lowpoly_dark.jpg) -->
+  <defs>
+    <radialGradient id="about-halo-glow" cx="50%" cy="17%" r="30%">
+      <stop offset="0%" stop-color="#FF3853" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#E11D38" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E11D38" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="about-floor" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="soft-head-clip-2">
+      <path d="
+        M 294,154
+        C 328,154 358,162 382,176
+        L 438,118 C 448,108 460,115 458,130
+        L 442,240
+        C 450,266 451,290 445,310
+        C 466,316 484,318 494,315 C 500,313 504,320 498,327
+        C 479,350 451,368 416,378
+        C 386,408 344,424 294,424
+        C 244,424 202,408 172,378
+        C 137,368 109,350 90,327
+        C 84,320 88,313 94,315 C 104,318 122,316 143,310
+        C 137,290 138,266 146,240
+        L 130,130 C 128,115 140,108 150,118
+        L 206,176
+        C 230,162 260,154 294,154 Z
+      "/>
+    </clipPath>
+  </defs>
+
+  <!-- Floor shadow & halo ambient glow -->
+  <ellipse cx="306" cy="596" rx="166" ry="34" fill="url(#about-floor)"/>
+  <circle cx="294" cy="112" r="158" fill="url(#about-halo-glow)"/>
+
+  <!-- Soft Chibi Porcelain Angel Wings (Left & Right, matching soft toy aesthetic) -->
+  <g id="soft-chibi-wings">
+    <!-- Left Small Wing -->
+    <path d="
+      M 218,448
+      C 178,426 138,422 122,434
+      C 114,440 122,452 140,456
+      C 122,460 116,472 126,480
+      C 136,487 154,486 168,484
+      C 156,494 160,504 174,506
+      C 192,508 214,496 232,482 Z
+    " fill="#E8E4DB"/>
+    <!-- Right Prominent Wing (exact silhouette of soft render!) -->
+    <path d="
+      M 366,442
+      C 412,408 468,384 488,396
+      C 498,402 490,420 468,430
+      C 488,430 496,444 482,456
+      C 468,468 446,470 432,470
+      C 448,476 446,492 428,496
+      C 406,502 380,492 358,476 Z
+    " fill="#F4F1EB"/>
+    <path d="M 382,448 C 418,426 454,412 474,414" fill="none" stroke="#DCD7CC" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 388,464 C 418,452 446,444 466,446" fill="none" stroke="#DCD7CC" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Soft Vinyl Chibi Plush Body (Spherical Paws, Soft Legs & Curled Sausage Tail!) -->
+  <g id="soft-vinyl-body">
+    <!-- Torso -->
+    <path d="M 244,404 L 346,404 C 364,438 372,486 364,536 L 230,536 C 222,486 230,438 244,404 Z" fill="#EAE6DD"/>
+    <ellipse cx="295" cy="422" rx="56" ry="18" fill="#CFC9BE"/>
+
+    <!-- Left Chubby Seated Leg -->
+    <ellipse cx="236" cy="542" rx="64" ry="48" transform="rotate(-10 236 542)" fill="#F3F0EA"/>
+    <ellipse cx="232" cy="552" rx="54" ry="34" transform="rotate(-10 232 552)" fill="#EAE6DD"/>
+
+    <!-- Right Curled Plush Tail wrapping in front -->
+    <path d="
+      M 356,518
+      C 408,516 442,542 436,574
+      C 430,604 382,614 334,598
+      C 302,586 288,564 298,546
+      C 308,528 334,528 358,542
+      C 374,552 380,554 374,544 Z
+    " fill="#EFECE5"/>
+    <ellipse cx="358" cy="570" rx="66" ry="36" transform="rotate(14 358 570)" fill="#F5F3ED"/>
+
+    <!-- Left Round Sphere Paw (signature of soft 3D render!) -->
+    <circle cx="228" cy="468" r="38" fill="#EFECE5"/>
+    <circle cx="224" cy="462" r="30" fill="#F8F6F1"/>
+
+    <!-- Right Raised Round Sphere Paw -->
+    <path d="M 332,428 C 358,434 384,456 394,484 L 352,504 C 340,482 324,462 314,448 Z" fill="#E5E0D7"/>
+    <circle cx="380" cy="494" r="46" fill="#ECE8E0"/>
+    <circle cx="375" cy="488" r="37" fill="#F7F5F0"/>
+  </g>
+
+  <!-- Slightly Tilted (-4°) Soft Vinyl Head + Spiked Ring Halo -->
+  <g transform="rotate(-4 294 280)">
+    <!-- Connected Spiked Crimson Ring Halo -->
+    <g id="about-spiked-halo">
+      <path d="M 198,104 A 96,18 0 0,1 390,104" fill="none" stroke="#991226" stroke-width="8.5" stroke-linecap="round"/>
+      <path d="M 238,74 Q 238,88 245,91 Q 238,94 238,106 Q 238,94 231,91 Q 238,88 238,74 Z" fill="#A8142A"/>
+      <path d="M 294,70 Q 294,84 301,87 Q 294,90 294,102 Q 294,90 287,87 Q 294,84 294,70 Z" fill="#B5162E"/>
+      <path d="M 350,74 Q 350,88 357,91 Q 350,94 350,106 Q 350,94 343,91 Q 350,88 350,74 Z" fill="#A8142A"/>
+
+      <path d="M 198,104 A 96,18 0 0,0 390,104" fill="none" stroke="#EE2440" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 204,104 A 90,15 0 0,0 384,104" fill="none" stroke="#FF5C72" stroke-width="2.8" stroke-linecap="round" opacity="0.75"/>
+
+      <path d="M 198,84 Q 198,104 206,104 Q 198,104 198,124 Q 198,104 190,104 Q 198,104 198,84 Z" fill="#E11D38"/>
+      <path d="M 390,84 Q 390,104 398,104 Q 390,104 390,124 Q 390,104 382,104 Q 390,104 390,84 Z" fill="#E11D38"/>
+      <path d="M 238,96 Q 238,118 248,118 Q 238,118 238,140 Q 238,118 228,118 Q 238,118 238,96 Z" fill="#F42C48"/>
+      <path d="M 350,96 Q 350,118 360,118 Q 350,118 350,140 Q 350,118 340,118 Q 350,118 350,96 Z" fill="#F42C48"/>
+      <path d="M 294,99 Q 294,122 304,122 Q 294,122 294,145 Q 294,122 284,122 Q 294,122 294,99 Z" fill="#FF3F59"/>
+    </g>
+
+    <!-- Soft Faceted Head -->
+    <g clip-path="url(#soft-head-clip-2)">
+      <rect x="80" y="105" width="430" height="330" fill="#F2EFE8"/>
+      <ellipse cx="294" cy="158" rx="92" ry="24" fill="#FADCE0" opacity="0.52"/>
+
+      <polygon points="126,110 216,178 142,246" fill="#FAF8F4"/>
+      <path d="M 148,144 C 166,162 186,178 196,190 L 156,230 C 150,204 146,170 148,144 Z" fill="#DFDAD0"/>
+
+      <polygon points="462,110 446,246 372,178" fill="#F1EEE7"/>
+      <path d="M 440,144 C 442,170 438,204 432,230 L 392,190 C 402,178 422,162 440,144 Z" fill="#D4CFC4"/>
+
+      <polygon points="206,154 252,152 250,222 194,218" fill="#FCFBF8"/>
+      <polygon points="252,152 294,152 294,224 250,222" fill="#FFFFFF"/>
+      <polygon points="294,152 336,152 338,222 294,224" fill="#F7F5F0"/>
+      <polygon points="336,152 382,154 394,218 338,222" fill="#EFECE5"/>
+
+      <polygon points="142,246 194,218 190,288 138,286" fill="#F2EFE9"/>
+      <polygon points="194,218 250,222 248,294 190,288" fill="#FAF8F4"/>
+      <polygon points="250,222 294,224 294,296 248,294" fill="#F6F4EE"/>
+      <polygon points="294,224 338,222 340,294 294,296" fill="#F1EEE7"/>
+      <polygon points="338,222 394,218 398,288 340,294" fill="#EAE6DD"/>
+      <polygon points="394,218 446,246 450,286 398,288" fill="#E3DED4"/>
+
+      <polygon points="84,318 138,286 190,288 172,378" fill="#EAE6DD"/>
+      <polygon points="190,288 248,294 252,372 190,366" fill="#F5F3ED"/>
+      <polygon points="248,294 294,296 294,376 252,372" fill="#F2EFE8"/>
+      <polygon points="294,296 340,294 336,372 294,376" fill="#ECE8DF"/>
+      <polygon points="340,294 398,288 398,366 336,372" fill="#E5E0D7"/>
+      <polygon points="398,288 450,286 504,318 416,378" fill="#DCD7CC"/>
+
+      <polygon points="172,378 252,372 294,376 294,428 212,416" fill="#E7E3DA"/>
+      <polygon points="294,376 336,372 416,378 376,416 294,428" fill="#DDD8CE"/>
+    </g>
+
+    <!-- Glossy Almond Y2K Eyes + Asymmetric Star Glints -->
+    <g id="about-eyes">
+      <path d="M 156,280 C 188,274 234,296 250,340 C 256,356 246,370 226,370 C 190,370 160,342 152,304 C 149,290 150,283 156,280 Z" fill="#0B0B0F"/>
+      <path d="M 158,292 C 157,318 176,350 208,362" fill="none" stroke="#FAF8F4" stroke-width="3.4" stroke-linecap="round" opacity="0.7"/>
+
+      <path d="M 432,280 C 400,274 354,296 338,340 C 332,356 342,370 362,370 C 398,370 428,342 436,304 C 439,290 438,283 432,280 Z" fill="#0B0B0F"/>
+      <path d="M 430,292 C 431,318 412,350 380,362" fill="none" stroke="#FAF8F4" stroke-width="3.4" stroke-linecap="round" opacity="0.7"/>
+
+      <!-- Left Eye Double Sparkle -->
+      <path d="M 188,298 Q 188,320 205,320 Q 188,320 188,342 Q 188,320 171,320 Q 188,320 188,298 Z" fill="#E11D38"/>
+      <path d="M 188,304 Q 188,320 199,320 Q 188,320 188,336 Q 188,320 177,320 Q 188,320 188,304 Z" fill="#FFFFFF"/>
+
+      <path d="M 204,334 Q 204,344 212,344 Q 204,344 204,354 Q 204,344 196,344 Q 204,344 204,334 Z" fill="#E11D38"/>
+      <path d="M 204,337 Q 204,344 209,344 Q 204,344 204,351 Q 204,344 199,344 Q 204,344 204,337 Z" fill="#FFFFFF"/>
+
+      <!-- Right Eye Corner Sparkle -->
+      <path d="M 364,330 Q 364,348 380,348 Q 364,348 364,366 Q 364,348 348,348 Q 364,348 364,330 Z" fill="#E11D38"/>
+      <path d="M 364,335 Q 364,348 375,348 Q 364,348 364,361 Q 364,348 353,348 Q 364,348 364,335 Z" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- Also save to brand/logos so user has the new logo variation in their brand folder! -->
+</svg>

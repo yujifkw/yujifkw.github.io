@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" width="600" height="620">
+  <!-- Mascot M2 Dark Edition: Floating Tilted Winged Plush Low-Poly Mascot on Transparent Dark Theme -->
+  <defs>
+    <radialGradient id="wing-glow" cx="50%" cy="42%" r="44%">
+      <stop offset="0%" stop-color="#E11D38" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#E11D38" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#E11D38" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="300" cy="270" r="240" fill="url(#wing-glow)"/>
+
+  <!-- Asymmetric Low-Poly Gothic Crimson/Obsidian Wings -->
+  <g stroke="#E11D38" stroke-width="1.6" stroke-linejoin="round">
+    <polygon points="216,356 152,296 82,246 126,314 96,358 142,364 128,428 176,394 232,406" fill="#171720"/>
+    <polygon points="374,340 422,236 518,148 466,236 508,268 458,298 494,356 436,348 418,408 366,380" fill="#171720"/>
+  </g>
+
+  <!-- Tall Needle 4-Point Sparkles -->
+  <polygon points="154,178 160,222 176,228 160,234 154,278 148,234 132,228 148,222" fill="#F4F2EE" opacity="0.88"/>
+  <polygon points="454,424 460,468 476,474 460,480 454,524 448,480 432,474 448,468" fill="#E11D38"/>
+
+  <!-- Floating Tilted Low-Poly Plush Doll Body -->
+  <g transform="translate(38, 42) rotate(-8 270 420)" stroke="#B8B2A6" stroke-width="1.4" stroke-linejoin="round">
+    <polygon points="214,358 158,386 174,432 232,404" fill="#FAF8F4"/>
+    <polygon points="158,386 148,412 162,436 174,432" fill="#1A1A22" stroke="#E11D38" stroke-width="1.2"/>
+    <polygon points="232,404 186,472 234,502 268,442" fill="#F2EFE8"/>
+    <polygon points="186,472 196,496 224,508 234,502" fill="#1A1A22" stroke="#E11D38" stroke-width="1.2"/>
+    <polygon points="268,442 262,516 322,520 320,432" fill="#EAE6DD"/>
+    <polygon points="262,516 276,530 312,532 322,520" fill="#1A1A22" stroke="#E11D38" stroke-width="1.2"/>
+    <polygon points="304,364 368,408 338,448 296,412" fill="#ECE8DF"/>
+    <polygon points="368,408 372,436 352,454 338,448" fill="#1A1A22" stroke="#E11D38" stroke-width="1.2"/>
+    <polygon points="214,354 312,360 296,406 226,398" fill="#121218" stroke="#121218"/>
+  </g>
+
+  <!-- Tilted Favorite Head (-13°) -->
+  <g transform="translate(70, -4) scale(0.86) rotate(-13 256 270)">
+    <polygon points="184,96 188,108 202,112 188,116 184,128 180,116 166,112 180,108" fill="#7A0E1E"/>
+    <polygon points="220,90 224,102 238,106 224,110 220,122 216,110 202,106 216,102" fill="#911124"/>
+    <polygon points="256,88 260,100 274,104 260,108 256,120 252,108 238,104 252,100" fill="#911124"/>
+    <polygon points="292,90 296,102 310,106 296,110 292,122 288,110 274,106 288,102" fill="#911124"/>
+    <polygon points="328,96 332,108 346,112 332,116 328,128 324,116 310,112 324,108" fill="#7A0E1E"/>
+    <polygon points="154,104 160,120 176,125 160,130 154,146 148,130 132,125 148,120" fill="#B0152C"/>
+    <polygon points="358,104 364,120 380,125 364,130 358,146 352,130 336,125 352,120" fill="#B0152C"/>
+    <polygon points="196,110 202,128 224,134 202,140 196,158 190,140 168,134 190,128" fill="#E11D38"/>
+    <polygon points="256,114 263,134 288,140 263,146 256,166 249,146 224,140 249,134" fill="#FF3B56"/>
+    <polygon points="316,110 322,128 344,134 322,140 316,158 310,140 288,134 310,128" fill="#E11D38"/>
+
+    <g stroke="#C6C0B4" stroke-width="1.3" stroke-linejoin="round">
+      <polygon points="114,136 202,198 124,258" fill="#FFFFFF"/>
+      <polygon points="114,136 146,236 124,258" fill="#EFECE5"/>
+      <polygon points="130,166 184,206 144,244" fill="#D5D0C5"/>
+      <polygon points="398,136 388,258 310,198" fill="#F8F6F2"/>
+      <polygon points="398,136 366,236 388,258" fill="#E6E1D7"/>
+      <polygon points="382,166 368,244 328,206" fill="#CBC5B9"/>
+      <polygon points="202,198 256,192 256,246 182,240" fill="#FFFFFF"/>
+      <polygon points="256,192 310,198 330,240 256,246" fill="#FAF8F4"/>
+      <polygon points="124,258 202,198 182,240" fill="#F6F3ED"/>
+      <polygon points="388,258 330,240 310,198" fill="#ECE8DF"/>
+      <polygon points="182,240 256,246 256,312 192,298" fill="#FFFFFF"/>
+      <polygon points="256,246 330,240 320,298 256,312" fill="#F6F3ED"/>
+      <polygon points="124,258 182,240 192,298 130,296" fill="#F1EEE7"/>
+      <polygon points="388,258 382,296 320,298 330,240" fill="#E6E1D8"/>
+      <polygon points="124,258 130,296 112,334 66,294" fill="#F7F5F0"/>
+      <polygon points="66,294 112,334 136,348" fill="#E4DFD6"/>
+      <polygon points="112,334 148,368 86,358" fill="#ECE8DF"/>
+      <polygon points="388,258 446,294 400,334 382,296" fill="#ECE8DF"/>
+      <polygon points="446,294 376,348 400,334" fill="#D8D3C8"/>
+      <polygon points="400,334 426,358 364,368" fill="#E2DDD3"/>
+      <polygon points="192,298 256,312 256,380 218,370" fill="#F8F6F1"/>
+      <polygon points="256,312 320,298 294,370 256,380" fill="#EFECE4"/>
+      <polygon points="130,296 148,368 218,370 192,298" fill="#EAE6DD"/>
+      <polygon points="382,296 320,298 294,370 364,368" fill="#E0DBD0"/>
+      <polygon points="148,368 218,370 256,380 256,422 184,404" fill="#E2DDD3"/>
+      <polygon points="364,368 328,404 256,422 256,380 294,370" fill="#D4CFC4"/>
+    </g>
+
+    <polygon points="138,292 204,312 224,366 162,362 136,332" fill="#0A0A0C"/>
+    <polygon points="374,292 376,332 350,362 288,366 308,312" fill="#0A0A0C"/>
+    <polygon points="178,314 183,329 198,334 183,339 178,354 173,339 158,334 173,329" fill="#E11D38"/>
+    <polygon points="178,320 181,331 192,334 181,337 178,348 175,337 164,334 175,331" fill="#F4F2EE"/>
+    <polygon points="334,314 339,329 354,334 339,339 334,354 329,339 314,334 329,329" fill="#E11D38"/>
+    <polygon points="334,320 337,331 348,334 337,337 334,348 331,337 320,334 331,331" fill="#F4F2EE"/>
+  </g>
+</svg>

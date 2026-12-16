@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Tensho Simplified Mono Silhouette Icon (1-Color Stencil / Favicon / 16px-32px Badge) -->
+  <!-- Star-Crown Halo -->
+  <polygon points="158,104 164,119 180,124 164,129 158,144 152,129 136,124 152,119" fill="#0A0A0C"/>
+  <polygon points="354,104 360,119 376,124 360,129 354,144 348,129 332,124 348,119" fill="#0A0A0C"/>
+  <polygon points="202,106 208,123 226,128 208,133 202,150 196,133 178,128 196,123" fill="#0A0A0C"/>
+  <polygon points="310,106 316,123 334,128 316,133 310,150 304,133 286,128 304,123" fill="#0A0A0C"/>
+  <polygon points="256,96 264,122 290,128 264,134 256,160 248,134 222,128 248,122" fill="#0A0A0C"/>
+
+  <!-- Angular Low-Poly Cat Head Silhouette with Cutout Square-Polygonal Eyes & Double Cheek Spikes -->
+  <path fill="#0A0A0C" fill-rule="evenodd" d="
+    M 114,136 L 202,198 L 256,192 L 310,198 L 398,136
+    L 388,258 L 446,294 L 400,334 L 426,358 L 364,368
+    L 328,404 L 256,422 L 184,404 L 148,368 L 86,358
+    L 112,334 L 66,294 L 124,258 Z
+    M 138,292 L 204,312 L 224,366 L 162,362 L 136,332 Z
+    M 374,292 L 308,312 L 288,366 L 350,362 L 376,332 Z
+  "/>
+  <!-- 4-Point Star Eye Glints -->
+  <polygon points="178,318 182,330 194,334 182,338 178,350 174,338 162,334 174,330" fill="#0A0A0C"/>
+  <polygon points="334,318 338,330 350,334 338,338 334,350 330,338 318,334 330,330" fill="#0A0A0C"/>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Tensho Soft Low-Poly Icon (Light Theme) — Disconnected Floating Stars + Bold Chibi Rim Shadow (pin_07 style!) -->
+  <defs>
+    <path id="chibi-head-shape" d="
+      M 256,178
+      C 292,178 322,188 344,204
+      L 392,148 C 399,140 410,145 409,158
+      L 398,256
+      C 404,278 405,298 400,316
+      C 420,322 438,324 448,321 C 454,319 457,326 452,332
+      C 432,356 402,374 368,382
+      C 340,408 302,422 256,422
+      C 210,422 172,408 144,382
+      C 110,374 80,356 60,332
+      C 55,326 58,319 64,321 C 74,324 92,322 112,316
+      C 107,298 108,278 114,256
+      L 103,158 C 102,145 113,140 120,148
+      L 168,204
+      C 190,188 220,178 256,178 Z
+    "/>
+    <clipPath id="chibi-head-clip-light">
+      <use href="#chibi-head-shape"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="108" fill="#F4F2EE"/>
+
+  <!-- Bold Black Left-Cheek Graphic Rim Offset (Directly inspired by pin_07's black cel-shadow on left cheek!) -->
+  <g transform="translate(-10, 6)">
+    <use href="#chibi-head-shape" fill="#0A0A0C"/>
+  </g>
+
+  <!-- Disconnected Floating 4-Point Stars Halo (NO connecting wire) -->
+  <g id="floating-stars-halo">
+    <path d="M 188,92 Q 188,104 200,104 Q 188,104 188,116 Q 188,104 176,104 Q 188,104 188,92 Z" fill="#0A0A0C" opacity="0.55"/>
+    <path d="M 222,84 Q 222,95 233,95 Q 222,95 222,106 Q 222,95 211,95 Q 222,95 222,84 Z" fill="#0A0A0C" opacity="0.7"/>
+    <path d="M 256,82 Q 256,93 267,93 Q 256,93 256,104 Q 256,93 245,93 Q 256,93 256,82 Z" fill="#0A0A0C" opacity="0.7"/>
+    <path d="M 290,84 Q 290,95 301,95 Q 290,95 290,106 Q 290,95 279,95 Q 290,95 290,84 Z" fill="#0A0A0C" opacity="0.7"/>
+    <path d="M 324,92 Q 324,104 336,104 Q 324,104 324,116 Q 324,104 312,104 Q 324,104 324,92 Z" fill="#0A0A0C" opacity="0.55"/>
+
+    <path d="M 156,100 Q 156,117 172,117 Q 156,117 156,134 Q 156,117 140,117 Q 156,117 156,100 Z" fill="#B0152C"/>
+    <path d="M 356,100 Q 356,117 372,117 Q 356,117 356,134 Q 356,117 340,117 Q 356,117 356,100 Z" fill="#B0152C"/>
+
+    <path d="M 198,108 Q 198,129 218,129 Q 198,129 198,150 Q 198,129 178,129 Q 198,129 198,108 Z" fill="#E11D38"/>
+    <path d="M 314,108 Q 314,129 334,129 Q 314,129 314,150 Q 314,129 294,129 Q 314,129 314,108 Z" fill="#E11D38"/>
+    <path d="M 256,110 Q 256,136 281,136 Q 256,136 256,162 Q 256,136 231,136 Q 256,136 256,110 Z" fill="#E11D38"/>
+  </g>
+
+  <!-- Soft Lineless Porcelain Facets -->
+  <g clip-path="url(#chibi-head-clip-light)">
+    <rect x="50" y="130" width="412" height="305" fill="#FFFFFF"/>
+    <polygon points="98,136 182,202 112,260" fill="#FFFFFF"/>
+    <polygon points="98,136 142,238 112,260" fill="#F2EFE8"/>
+    <path d="M 118,168 L 166,208 L 126,244 Z" fill="#E5E0D6"/>
+    <polygon points="414,136 400,260 330,202" fill="#F8F6F2"/>
+    <polygon points="414,136 370,238 400,260" fill="#ECE8DF"/>
+    <path d="M 394,168 L 386,244 L 346,208 Z" fill="#DDD7CC"/>
+    <polygon points="168,176 256,174 256,246 168,242" fill="#FFFFFF"/>
+    <polygon points="256,174 344,176 344,242 256,246" fill="#FAF8F4"/>
+    <polygon points="168,242 256,246 256,322 178,312" fill="#FFFFFF"/>
+    <polygon points="256,246 344,242 334,312 256,322" fill="#F6F3ED"/>
+    <polygon points="54,322 106,316 178,312 144,384" fill="#EFECE4"/>
+    <polygon points="178,312 256,322 256,386 196,378" fill="#FAF8F4"/>
+    <polygon points="256,322 334,312 316,378 256,386" fill="#F2EFE8"/>
+    <polygon points="334,312 406,316 458,322 368,384" fill="#E6E1D7"/>
+    <polygon points="144,384 256,386 256,426 176,416" fill="#ECE8DF"/>
+    <polygon points="256,386 368,384 336,416 256,426" fill="#E1DCD1"/>
+  </g>
+
+  <!-- Crisp Outer Contour Only (like pin_07) -->
+  <use href="#chibi-head-shape" fill="none" stroke="#0A0A0C" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Eyes -->
+  <g id="soft-eyes">
+    <path d="M 132,292 C 160,286 204,308 220,348 C 225,362 216,374 196,373 C 164,371 136,346 128,312 C 126,300 127,294 132,292 Z" fill="#0A0A0C"/>
+    <path d="M 380,292 C 352,286 308,308 292,348 C 287,362 296,374 316,373 C 348,371 376,346 384,312 C 386,300 385,294 380,292 Z" fill="#0A0A0C"/>
+    <path d="M 176,310 Q 176,333 193,333 Q 176,333 176,356 Q 176,333 159,333 Q 176,333 176,310 Z" fill="#E11D38"/>
+    <path d="M 176,317 Q 176,333 188,333 Q 176,333 176,349 Q 176,333 164,333 Q 176,333 176,317 Z" fill="#FFFFFF"/>
+    <path d="M 336,310 Q 336,333 353,333 Q 336,333 336,356 Q 336,333 319,333 Q 336,333 336,310 Z" fill="#E11D38"/>
+    <path d="M 336,317 Q 336,333 348,333 Q 336,333 336,349 Q 336,333 324,333 Q 336,333 336,317 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tensho - Portfolio</title>
+  <meta name="description" content="Tensho (Yuji / @otenshy) — Compositor de letras e melodias, Legendista YouTube (CC), Designer Gráfico e Ilustrador." />
+  <meta property="og:title" content="Tensho - Portfolio" />
+  <meta property="og:description" content="Composição (Letras & Melodias) • Legendas YouTube • Design & Ilustração." />
+  <meta property="og:image" content="assets/brand/hero_bg_halo.jpg" />
+  <meta name="theme-color" content="#0A0A0C" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg?v=3" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png?v=3" />
+
+  <!-- Google Fonts matching Chiyori's editorial voice + JP support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@700;900&family=Poppins:wght@700;800;900&family=Six+Caps&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css?v=20261216-8" />
+</head>
+<body>
+  <!-- Discrete copy notice -->
+  <div id="toast" class="copy-toast" role="status" aria-live="polite"></div>
+
+  <!-- ================= HEADER / NAVBAR (Clean minimal like reference) ================= -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a href="#home" class="nav-brand" aria-label="Tensho Início">
+        <img src="assets/brand/logo_tensho_white_red.svg" alt="Tensho Logo" width="32" height="32" />
+        <span>Tensho</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobile-menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-i18n="nav_home">HOME</a></li>
+        <li><a href="#sobre" class="nav-link" data-i18n="nav_about">SOBRE</a></li>
+        <li><a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">PORTFÓLIO</a></li>
+        <li><a href="#servicos" class="nav-link" data-i18n="nav_services">SERVIÇOS</a></li>
+        <li><a href="#contato" class="nav-link" data-i18n="nav_contact">CONTATO</a></li>
+      </ul>
+
+      <button id="lang-btn" class="lang-switch" type="button" aria-label="Mudar idioma">PT</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= 01. HERO ================= -->
+    <section id="home" class="screen hero-section" data-section="home">
+      <div class="hero-backdrop" aria-hidden="true">
+        <picture>
+          <source srcset="assets/brand/hero_bg_halo.webp" type="image/webp" />
+          <img
+            src="assets/brand/hero_bg_halo.jpg"
+            alt=""
+            class="hero-backdrop-img"
+            width="2660"
+            height="1496"
+            fetchpriority="high"
+          />
+        </picture>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Left Column -->
+        <div class="hero-left">
+          <p class="section-kicker" data-i18n="hero_kicker">COMPOSITOR &amp; LEGENDISTA</p>
+
+          <p class="hero-lead" data-i18n="hero_lead">
+            LETRAS, MELODIAS, LEGENDAS &amp; ARTES VISUAIS
+          </p>
+
+          <a href="#portfolio" class="cta-pill">
+            <span data-i18n="hero_cta">VER PROJETOS</span>
+            <span class="cta-arrow">&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Center Stage kept open for the glowing halo backdrop -->
+        <div class="hero-spacer" aria-hidden="true"></div>
+
+        <!-- Right Column -->
+        <div class="hero-right">
+          <h1 class="poster-word">TENSHO</h1>
+          <p class="poster-jp">テンショ</p>
+
+          <div class="social-row" aria-label="Redes sociais">
+            <a href="https://www.youtube.com/@otenshy" target="_blank" rel="noopener noreferrer" title="YouTube (@otenshy)" aria-label="YouTube @otenshy">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="https://open.spotify.com/artist/0VdDXC1iv29nNA0W8M0WiQ" target="_blank" rel="noopener noreferrer" title="Spotify" aria-label="Spotify">
+              <i class="fa-brands fa-spotify"></i>
+            </a>
+            <a href="https://www.behance.net/otenshy" target="_blank" rel="noopener noreferrer" title="Behance" aria-label="Behance">
+              <i class="fa-brands fa-behance"></i>
+            </a>
+            <a href="https://x.com/otenshy" target="_blank" rel="noopener noreferrer" title="X / Twitter (@otenshy)" aria-label="X / Twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://instagram.com/o.tenshy" target="_blank" rel="noopener noreferrer" title="Instagram (@o.tenshy)" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <button type="button" class="copy-discord-btn" data-discord="@otenshy" title="Discord: @otenshy" aria-label="Copiar Discord @otenshy">
+              <i class="fa-brands fa-discord"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container floor-decor">
+        <div class="decor-index">
+          <strong>00</strong>
+          <span class="decor-rule"></span>
+          <span class="decor-ticks">|||||</span>
+        </div>
+        <div class="decor-dots">
+          <span class="active"></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02. SOBRE MIM ================= -->
+    <section id="sobre" class="screen sobre-section" data-section="sobre">
+      <div class="container sobre-grid">
+        <div class="sobre-left">
+          <p class="section-kicker" data-i18n="about_kicker">SOBRE</p>
+          <h2 class="display-heading">
+            <span data-i18n="about_hello">Pode me chamar de</span>
+            <span class="text-crimson">Tensho</span>
+          </h2>
+          <div class="short-bar"></div>
+
+          <p class="about-intro" data-i18n="about_p1">
+            Me chamo <strong>Yuji</strong> (21 anos), criador por trás do <strong>@otenshy</strong> e do <strong>@oGuriTrash</strong>.
+          </p>
+
+          <div class="about-tabs" role="tablist" aria-label="O que eu faço">
+            <button type="button" class="about-tab active" role="tab" id="about-tab-music" aria-selected="true" aria-controls="about-panel-music" data-focus="music" data-i18n="about_focus_music">Música</button>
+            <button type="button" class="about-tab" role="tab" id="about-tab-subs" aria-selected="false" aria-controls="about-panel-subs" data-focus="subs" tabindex="-1" data-i18n="about_focus_subs">Legendas</button>
+            <button type="button" class="about-tab" role="tab" id="about-tab-design" aria-selected="false" aria-controls="about-panel-design" data-focus="design" tabindex="-1" data-i18n="about_focus_design">Design</button>
+            <button type="button" class="about-tab" role="tab" id="about-tab-code" aria-selected="false" aria-controls="about-panel-code" data-focus="code" tabindex="-1" data-i18n="about_focus_code">Código</button>
+          </div>
+
+          <div class="about-panels">
+            <div class="about-panel" role="tabpanel" id="about-panel-music" aria-labelledby="about-tab-music" data-panel="music">
+              <p data-i18n="about_music">Sou <strong>compositor de letras e melodias</strong>. Escrevo músicas autorais, músicas geek e adaptações em português de músicas japonesas, cuidando da métrica, da rima e da melodia vocal.</p>
+            </div>
+            <div class="about-panel" role="tabpanel" id="about-panel-subs" aria-labelledby="about-tab-subs" data-panel="subs" hidden>
+              <p data-i18n="about_subs">Faço <strong>legendas estilizadas para YouTube (CC/YTT)</strong>, com efeitos contextuais, tracking e legendas avançadas para clipes e músicas.</p>
+            </div>
+            <div class="about-panel" role="tabpanel" id="about-panel-design" aria-labelledby="about-tab-design" data-panel="design" hidden>
+              <p data-i18n="about_design">Crio <strong>design gráfico e ilustração digital</strong> para redes, marcas, capas e thumbnails.</p>
+            </div>
+            <div class="about-panel" role="tabpanel" id="about-panel-code" aria-labelledby="about-tab-code" data-panel="code" hidden>
+              <p data-i18n="about_code">Programo as ferramentas que uso no dia a dia, como mods e scripts para Aegisub, além de projetos próprios como o MestrarRPG.</p>
+            </div>
+          </div>
+
+          <p class="bio-status-note" data-i18n="about_paused_note">
+            Edição/AMV e Stream Overlays estão pausados por enquanto, para focar em música, legendas e design/ilustração.
+          </p>
+        </div>
+
+        <div class="sobre-mascot-col">
+          <img
+            src="assets/brand/tensho_soft_redwings_cutout.png"
+            alt="Mascote Tensho com asas vermelhas facetadas"
+            class="about-mascot"
+          />
+        </div>
+
+        <div class="sobre-right">
+          <p class="proj-heading" data-i18n="about_work">O QUE ESTOU FAZENDO</p>
+
+          <div class="proj-list">
+            <article class="proj-item is-open">
+              <button type="button" class="proj-toggle" id="proj-btn-1" aria-expanded="true" aria-controls="proj-panel-1">
+                <span class="proj-no">01</span>
+                <span class="proj-title">
+                  <strong>MestrarRPG</strong>
+                  <small data-i18n="proj_dev">EM DESENVOLVIMENTO</small>
+                </span>
+                <i class="fa-solid fa-plus proj-icon" aria-hidden="true"></i>
+              </button>
+              <div class="proj-panel" id="proj-panel-1" role="region" aria-labelledby="proj-btn-1">
+                <div class="proj-panel-inner">
+                  <p data-i18n="proj_mestrar">Site para mestrar RPG online: mesas, campanhas, convites por link, rolador de dados e tempo real, com D&amp;D 5e, Tormenta20 e Ordem Paranormal.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj-item">
+              <button type="button" class="proj-toggle" id="proj-btn-2" aria-expanded="false" aria-controls="proj-panel-2">
+                <span class="proj-no">02</span>
+                <span class="proj-title">
+                  <strong>Aegisub Tensho Edition</strong>
+                  <small data-i18n="proj_dev">EM DESENVOLVIMENTO</small>
+                </span>
+                <i class="fa-solid fa-plus proj-icon" aria-hidden="true"></i>
+              </button>
+              <div class="proj-panel" id="proj-panel-2" role="region" aria-labelledby="proj-btn-2" inert aria-hidden="true">
+                <div class="proj-panel-inner">
+                  <p data-i18n="proj_aegi">Mod do Aegisub para legendar AMV/nerdcore no YouTube: preview que imita o player do YT (YTT), paleta Ctrl+Space e painel Tensho.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj-item">
+              <button type="button" class="proj-toggle" id="proj-btn-3" aria-expanded="false" aria-controls="proj-panel-3">
+                <span class="proj-no">03</span>
+                <span class="proj-title">
+                  <strong>TenshoScripts</strong>
+                  <small data-i18n="proj_open">CÓDIGO ABERTO</small>
+                </span>
+                <i class="fa-solid fa-plus proj-icon" aria-hidden="true"></i>
+              </button>
+              <div class="proj-panel" id="proj-panel-3" role="region" aria-labelledby="proj-btn-3" inert aria-hidden="true">
+                <div class="proj-panel-inner">
+                  <p data-i18n="proj_scripts">Toolkit de automação para Aegisub, feito para legendadores de nerdcore e AMV.</p>
+                  <a class="proj-panel-link" href="https://github.com/yujifkw/Aegisub-TenshoScripts" target="_blank" rel="noopener noreferrer">
+                    <span data-i18n="proj_github">Abrir no GitHub</span> &nearr;
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="proj-discord copy-discord-btn" data-discord="@otenshy">
+            <span>
+              <small data-i18n="role_4_label">SEMPRE POR AQUI</small>
+              <strong>Discord &mdash; @otenshy</strong>
+            </span>
+            <i class="fa-brands fa-discord" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="container floor-decor">
+        <div class="decor-index">
+          <strong>01</strong>
+          <span class="decor-rule"></span>
+          <span class="decor-ticks">|||||</span>
+        </div>
+        <div class="decor-dots">
+          <span></span><span class="active"></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03. PORTFÓLIO ================= -->
+    <section id="portfolio" class="screen portfolio-section" data-section="portfolio">
+      <div class="portfolio-split">
+        <div class="portfolio-sidebar">
+          <div>
+            <h2 class="sidebar-title" data-i18n="port_title">Portfólio</h2>
+            <div class="sidebar-bar"></div>
+
+            <p class="sidebar-copy" data-i18n="port_desc">
+              Cada área tem o seu espaço. Escolha uma para ver os trabalhos.
+            </p>
+
+            <div class="cat-menu" role="tablist" aria-label="Categorias do portfólio">
+              <button type="button" class="cat-link active" role="tab" aria-selected="true" data-cat="subtitles" data-i18n="cat_subtitles">Legendas YouTube</button>
+              <button type="button" class="cat-link" role="tab" aria-selected="false" data-cat="music" data-i18n="cat_music">Composição &amp; Música</button>
+              <button type="button" class="cat-link" role="tab" aria-selected="false" data-cat="design" data-i18n="cat_design">Ilustração &amp; Design</button>
+              <button type="button" class="cat-link" role="tab" aria-selected="false" data-cat="archive" data-i18n="cat_archive">Edição &amp; Overlays (Arquivo)</button>
+            </div>
+
+            <a id="port-ext-link" href="https://www.youtube.com/playlist?list=PL4lu-e8FqgBF08r0B4RTGEPDNJxIUOQTy" target="_blank" rel="noopener noreferrer" class="sidebar-playlist-link">
+              <span id="port-ext-text">Abrir playlist completa</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+
+          <div class="decor-index light">
+            <strong>02</strong>
+            <span class="decor-rule"></span>
+            <span class="decor-ticks">|||||</span>
+          </div>
+        </div>
+
+        <div class="portfolio-canvas">
+          <!-- Legendas: dois players -->
+          <div class="stage" data-stage="subtitles">
+            <div class="stage-subtitles">
+              <figure class="player">
+                <div class="player-frame">
+                  <iframe data-src="https://www.youtube-nocookie.com/embed/PbX-kobwT54?rel=0" title="oShaman — Amor Gruda (legenda com tracking)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <button type="button" class="player-facade" aria-label="Assistir Amor Gruda no YouTube">
+                    <img src="assets/projects/yt_amor_gruda.jpg" alt="" loading="lazy" />
+                    <span class="facade-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                  </button>
+                </div>
+                <figcaption><strong>Amor Gruda</strong><span data-i18n="st_amor">oShaman · Legenda com tracking</span></figcaption>
+              </figure>
+              <figure class="player">
+                <div class="player-frame">
+                  <iframe data-src="https://www.youtube-nocookie.com/embed/uWhchQMpuHI?rel=0" title="oShaman — Convidado Especial (legenda avançada)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <button type="button" class="player-facade" aria-label="Assistir Convidado Especial no YouTube">
+                    <img src="assets/projects/yt_convidado_especial.jpg" alt="" loading="lazy" />
+                    <span class="facade-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                  </button>
+                </div>
+                <figcaption><strong>Convidado Especial</strong><span data-i18n="st_convidado">oShaman · Legenda avançada</span></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Composição: dois focos + playlist não listada -->
+          <div class="stage" data-stage="music" hidden>
+            <div class="stage-music">
+              <article class="music-row outline">
+                <span class="row-no">01</span>
+                <div>
+                  <h3 class="row-name">Tenshy</h3>
+                  <p class="row-role" data-i18n="mus_1_role">Adaptações em português e músicas geek</p>
+                  <p class="row-links">
+                    <a href="https://www.youtube.com/@otenshy" target="_blank" rel="noopener noreferrer">YouTube @otenshy &nearr;</a>
+                    <a href="https://open.spotify.com/artist/0VdDXC1iv29nNA0W8M0WiQ" target="_blank" rel="noopener noreferrer">Spotify &nearr;</a>
+                  </p>
+                </div>
+              </article>
+
+              <article class="music-row">
+                <span class="row-no">02</span>
+                <div>
+                  <h3 class="row-name">oGuriTrash</h3>
+                  <p class="row-role" data-i18n="mus_2_role">Músicas autorais</p>
+                  <p class="row-links">
+                    <a href="https://www.youtube.com/@oGuriTrash" target="_blank" rel="noopener noreferrer">YouTube @oGuriTrash &nearr;</a>
+                    <a href="https://open.spotify.com/intl-pt/artist/42esGnYzf7tujbCLmWR6OE" target="_blank" rel="noopener noreferrer">Spotify &nearr;</a>
+                  </p>
+                </div>
+              </article>
+
+              <div class="music-unlisted">
+                <div>
+                  <strong data-i18n="unl_label">Todas as minhas composições e letras</strong>
+                  <span data-i18n="unl_note">Playlist não listada, reunindo tudo em um só lugar.</span>
+                </div>
+                <a id="unlisted-link" class="unlisted-btn is-soon" aria-disabled="true" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="unl_soon">Em breve</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ilustração & Design: imersivo -->
+          <div class="stage" data-stage="design" hidden>
+            <div class="stage-design">
+              <span class="design-word" aria-hidden="true">ARTE</span>
+              <img class="design-flyer" src="assets/projects/flyer_tabela.jpg" alt="Flyer de tabela de preços do projeto Social Media Design" loading="lazy" />
+              <img class="design-art" src="assets/projects/ilustracao_recente.png" alt="Ilustração mais recente" loading="lazy" />
+              <div class="design-copy">
+                <h3 data-i18n="design_title">Ilustração &amp; Design</h3>
+                <p data-i18n="design_copy">Arte digital no Clip Studio Paint e peças gráficas para redes, como o flyer ao lado, do projeto Social Media Design.</p>
+                <a href="https://www.behance.net/gallery/201588295/Social-Media-Design" target="_blank" rel="noopener noreferrer" class="text-arrow" data-i18n="design_link">Ver no Behance &nearr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Edição & Overlays: arquivo -->
+          <div class="stage" data-stage="archive" hidden>
+            <div class="stage-archive">
+              <p class="paused-ribbon" data-i18n="arc_ribbon">Comissões pausadas · trabalhos de arquivo</p>
+              <figure class="player">
+                <div class="player-frame">
+                  <iframe data-src="https://www.youtube-nocookie.com/embed/DxrxNHVB-Xs?rel=0" title="GeekVibes — Waka Eh!" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <button type="button" class="player-facade" aria-label="Assistir Waka Eh! no YouTube">
+                    <img src="assets/projects/yt_waka_eh.jpg" alt="" loading="lazy" />
+                    <span class="facade-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                  </button>
+                </div>
+                <figcaption><strong>Waka Eh!</strong><span data-i18n="arc_waka">GeekVibes · AMV avançado</span></figcaption>
+              </figure>
+              <figure class="player">
+                <div class="player-frame">
+                  <iframe data-src="https://www.youtube-nocookie.com/embed/c24ZeLhNm7o?rel=0" title="Geedix — Resenha da Monarca" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <button type="button" class="player-facade" aria-label="Assistir Resenha da Monarca no YouTube">
+                    <img src="assets/projects/yt_amv_2.jpg" alt="" loading="lazy" />
+                    <span class="facade-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                  </button>
+                </div>
+                <figcaption><strong>Resenha da Monarca</strong><span data-i18n="arc_resenha">Geedix · AMV</span></figcaption>
+              </figure>
+              <a class="overlay-corner" href="https://www.behance.net/gallery/201588391/STREAM-OVERLAYS" target="_blank" rel="noopener noreferrer">
+                <img src="assets/projects/behance_overlays_cover.png" alt="Stream Overlays no Behance" loading="lazy" />
+                <span class="overlay-label"><strong>Stream Overlays</strong><em data-i18n="arc_behance">Ver no Behance &nearr;</em></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="canvas-footer">
+            <div class="quick-playlists" id="quick-playlists"></div>
+            <div class="decor-dots">
+              <span></span><span></span><span class="active"></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04. SERVIÇOS & TABELA DE PREÇOS ================= -->
+    <section id="servicos" class="screen servicos-section" data-section="servicos">
+      <div class="container">
+        <div class="servicos-head">
+          <div>
+            <p class="section-kicker" data-i18n="serv_kicker">SERVIÇOS</p>
+            <h2 class="display-heading">
+              <span data-i18n="serv_title_1">Tabela de</span>
+              <span class="text-crimson" data-i18n="serv_title_2">preços</span>
+            </h2>
+            <div class="short-bar"></div>
+            <p class="price-currency" data-i18n="price_currency">Valores em reais (R$).</p>
+          </div>
+
+          <div class="rules-text">
+            <p id="rule-how" data-i18n="rule_how">Cada linha já inclui tudo do nível anterior. O que está marcado com + é o que ela acrescenta.</p>
+            <p id="rule-lang" data-i18n="rule_lang">Outro idioma nas legendas: +50% sobre o nível escolhido.</p>
+            <p data-i18n="rule_neg">Canais e projetos recorrentes têm pacote fechado.</p>
+          </div>
+        </div>
+
+        <div class="board-tabs" role="tablist" aria-label="Categorias de serviço">
+          <button type="button" class="board-tab active" role="tab" aria-selected="true" data-serv="subtitles" data-i18n="stab_subtitles">Legendas YouTube</button>
+          <button type="button" class="board-tab" role="tab" aria-selected="false" data-serv="design" data-i18n="stab_design">Flyers &amp; Design</button>
+          <button type="button" class="board-tab" role="tab" aria-selected="false" data-serv="music" data-i18n="stab_music">Composição Musical</button>
+          <button type="button" class="board-tab is-paused-tab" role="tab" aria-selected="false" data-serv="paused" data-i18n="stab_paused">Edição &amp; Overlays (Pausado)</button>
+        </div>
+
+        <div id="pricing-board" aria-live="polite"></div>
+      </div>
+
+      <div class="container floor-decor">
+        <div class="decor-index">
+          <strong>03</strong>
+          <span class="decor-rule"></span>
+          <span class="decor-ticks">|||||</span>
+        </div>
+        <div class="decor-dots">
+          <span></span><span></span><span></span><span class="active"></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05. CONTATO & REDES ================= -->
+    <section id="contato" class="screen contato-section" data-section="contato">
+      <div class="container contato-grid">
+        <div class="contato-main">
+          <p class="section-kicker" data-i18n="contact_kicker">CONTATO</p>
+          <h2 class="display-heading">
+            <span data-i18n="contact_title_1">Minhas</span>
+            <span class="text-crimson" data-i18n="contact_title_2">redes</span>
+          </h2>
+          <div class="short-bar"></div>
+
+          <p class="contact-lead" data-i18n="contact_lead">
+            Para orçamentos de legendas, composição de letras e melodias, flyers/thumbnails ou parcerias, é só chamar:
+          </p>
+
+          <div class="contact-groups">
+            <div class="contact-group">
+              <p class="contact-group-title" data-i18n="contact_socials">REDES SOCIAIS</p>
+
+              <div class="contact-list">
+                <button type="button" class="contact-row copy-discord-btn" data-discord="@otenshy">
+                  <i class="fa-brands fa-discord c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong>Discord</strong>
+                    <span>@otenshy <em data-i18n="copy_hint">(clique p/ copiar)</em></span>
+                  </span>
+                  <i class="fa-solid fa-copy c-tail" aria-hidden="true"></i>
+                </button>
+
+                <a href="https://x.com/otenshy" target="_blank" rel="noopener noreferrer" class="contact-row">
+                  <i class="fa-brands fa-x-twitter c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong>Twitter / X</strong>
+                    <span>@otenshy</span>
+                  </span>
+                  <span class="c-tail c-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+
+                <a href="https://instagram.com/o.tenshy" target="_blank" rel="noopener noreferrer" class="contact-row">
+                  <i class="fa-brands fa-instagram c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong>Instagram</strong>
+                    <span>@o.tenshy</span>
+                  </span>
+                  <span class="c-tail c-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+
+                <a href="https://www.behance.net/otenshy" target="_blank" rel="noopener noreferrer" class="contact-row">
+                  <i class="fa-brands fa-behance c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong>Behance</strong>
+                    <span>behance.net/otenshy</span>
+                  </span>
+                  <span class="c-tail c-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-group">
+              <p class="contact-group-title" data-i18n="channels_title">ONDE OUVIR MINHAS MÚSICAS</p>
+
+              <div class="contact-list">
+                <a href="https://www.youtube.com/@otenshy" target="_blank" rel="noopener noreferrer" class="contact-row">
+                  <i class="fa-brands fa-youtube c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong>Tenshy (@otenshy)</strong>
+                    <span data-i18n="ch_tenshy">Músicas geek &amp; adaptações em português</span>
+                  </span>
+                  <span class="c-tail c-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+
+                <a href="https://open.spotify.com/artist/0VdDXC1iv29nNA0W8M0WiQ" target="_blank" rel="noopener noreferrer" class="contact-row spotify">
+                  <i class="fa-brands fa-spotify c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong data-i18n="ch_tenshy_sp_title">Tenshy no Spotify</strong>
+                    <span data-i18n="ch_tenshy_sp">Adaptações e músicas geek nas plataformas</span>
+                  </span>
+                  <span class="c-tail c-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+
+                <a href="https://www.youtube.com/@oGuriTrash" target="_blank" rel="noopener noreferrer" class="contact-row">
+                  <i class="fa-brands fa-youtube c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong>oGuriTrash</strong>
+                    <span data-i18n="ch_guri">Músicas autorais no YouTube</span>
+                  </span>
+                  <span class="c-tail c-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+
+                <a href="https://open.spotify.com/intl-pt/artist/42esGnYzf7tujbCLmWR6OE" target="_blank" rel="noopener noreferrer" class="contact-row spotify">
+                  <i class="fa-brands fa-spotify c-icon" aria-hidden="true"></i>
+                  <span class="c-meta">
+                    <strong data-i18n="ch_guri_sp_title">oGuriTrash no Spotify</strong>
+                    <span data-i18n="ch_guri_sp">Músicas autorais nas plataformas</span>
+                  </span>
+                  <span class="c-tail c-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="contato-art">
+          <picture>
+            <source srcset="assets/brand/tensho_contact_grunge.webp" type="image/webp" />
+            <img
+              src="assets/brand/tensho_contact_grunge.jpg"
+              alt="Arte da marca Tensho: gato alado com auréola de espinhos em vermelho, preto e branco"
+              width="1000"
+              height="1000"
+              loading="lazy"
+            />
+          </picture>
+        </figure>
+      </div>
+
+      <div class="container floor-decor">
+        <div class="decor-index">
+          <strong>04</strong>
+          <span class="decor-rule"></span>
+          <span class="decor-ticks">|||||</span>
+        </div>
+        <div class="decor-dots">
+          <span></span><span></span><span></span><span></span><span class="active"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer_line">TENSHO (テンショ) &mdash; YUJI (@OTENSHY)</p>
+  </footer>
+
+  <script src="script.js?v=20261216-8"></script>
+</body>
+</html>
