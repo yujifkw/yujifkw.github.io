@@ -514,7 +514,15 @@
       if (dict[k] !== undefined) el.innerHTML = dict[k];
     });
     const btn = document.getElementById('lang-btn');
-    if (btn) btn.textContent = lang.toUpperCase();
+    if (btn) {
+      btn.dataset.lang = lang;
+      btn.setAttribute('aria-label', lang === 'pt' ? 'Idioma: Português (mudar para inglês)' : 'Language: English (switch to Portuguese)');
+    }
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    if (menuBtn) {
+      const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-label', isOpen ? (lang === 'pt' ? 'Fechar menu' : 'Close menu') : (lang === 'pt' ? 'Abrir menu' : 'Open menu'));
+    }
     const tabs = document.querySelector('.about-tabs');
     if (tabs) tabs.setAttribute('aria-label', lang === 'pt' ? 'O que eu faço' : 'What I do');
     updateExtLink();
@@ -538,20 +546,43 @@
   /* -------------------- NAV -------------------- */
   function initNav() {
     const header = document.getElementById('site-header');
+    const progress = header ? header.querySelector('.nav-progress') : null;
     const menuBtn = document.getElementById('mobile-menu-btn');
     const wrap = document.getElementById('nav-links');
     const links = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('section[data-section]');
 
-    const onScroll = () => header && header.classList.toggle('scrolled', window.scrollY > 20);
+    // Scroll state + crimson reading-progress rule, updated once per frame
+    let ticking = false;
+    const updateScrollUI = () => {
+      ticking = false;
+      const y = window.scrollY;
+      if (header) header.classList.toggle('scrolled', y > 20);
+      if (progress) {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+        progress.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      }
+    };
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(updateScrollUI);
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+    window.addEventListener('resize', onScroll, { passive: true });
+    updateScrollUI();
 
     if ('IntersectionObserver' in window) {
       const obs = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
           if (e.isIntersecting) {
-            links.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === `#${e.target.id}`));
+            links.forEach((l) => {
+              const active = l.getAttribute('href') === `#${e.target.id}`;
+              l.classList.toggle('active', active);
+              if (active) l.setAttribute('aria-current', 'true');
+              else l.removeAttribute('aria-current');
+            });
           }
         });
       }, { rootMargin: '-40% 0px -45% 0px', threshold: 0 });
@@ -559,14 +590,23 @@
     }
 
     if (menuBtn && wrap) {
-      menuBtn.addEventListener('click', () => {
-        const open = wrap.classList.toggle('open');
+      const syncMenu = (open) => {
+        wrap.classList.toggle('open', open);
         menuBtn.setAttribute('aria-expanded', String(open));
+        const pt = state.lang === 'pt';
+        menuBtn.setAttribute('aria-label', open ? (pt ? 'Fechar menu' : 'Close menu') : (pt ? 'Abrir menu' : 'Open menu'));
+      };
+      menuBtn.addEventListener('click', () => syncMenu(!wrap.classList.contains('open')));
+      links.forEach((l) => l.addEventListener('click', () => syncMenu(false)));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && wrap.classList.contains('open')) {
+          syncMenu(false);
+          menuBtn.focus();
+        }
       });
-      links.forEach((l) => l.addEventListener('click', () => {
-        wrap.classList.remove('open');
-        menuBtn.setAttribute('aria-expanded', 'false');
-      }));
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 760 && wrap.classList.contains('open')) syncMenu(false);
+      });
     }
   }
 

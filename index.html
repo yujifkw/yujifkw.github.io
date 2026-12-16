@@ -21,33 +21,68 @@
   <!-- Font Awesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <link rel="stylesheet" href="style.css?v=20261216-8" />
+  <link rel="stylesheet" href="style.css?v=20261216-9" />
 </head>
 <body>
   <!-- Discrete copy notice -->
   <div id="toast" class="copy-toast" role="status" aria-live="polite"></div>
 
-  <!-- ================= HEADER / NAVBAR (Clean minimal like reference) ================= -->
+  <!-- ================= HEADER / NAVBAR (Editorial masthead: tall poster links + index numbers) ================= -->
   <header class="site-header" id="site-header">
     <nav class="navbar" aria-label="Navegação principal">
-      <a href="#home" class="nav-brand" aria-label="Tensho Início">
-        <img src="assets/brand/logo_tensho_white_red.svg" alt="Tensho Logo" width="32" height="32" />
-        <span>Tensho</span>
+      <a href="#home" class="nav-brand" aria-label="Tensho — início">
+        <img src="assets/brand/logo_tensho_white_red.svg" alt="" width="34" height="34" />
+        <span class="nav-brand-word" aria-hidden="true">TENSHO</span>
+        <span class="nav-brand-star" aria-hidden="true">&#10022;</span>
       </a>
 
-      <button class="mobile-toggle" id="mobile-menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-
       <ul class="nav-links" id="nav-links">
-        <li><a href="#home" class="nav-link active" data-i18n="nav_home">HOME</a></li>
-        <li><a href="#sobre" class="nav-link" data-i18n="nav_about">SOBRE</a></li>
-        <li><a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">PORTFÓLIO</a></li>
-        <li><a href="#servicos" class="nav-link" data-i18n="nav_services">SERVIÇOS</a></li>
-        <li><a href="#contato" class="nav-link" data-i18n="nav_contact">CONTATO</a></li>
+        <li>
+          <a href="#home" class="nav-link active" aria-current="true">
+            <span class="nav-no" aria-hidden="true">01</span>
+            <span class="nav-label" data-i18n="nav_home">HOME</span>
+          </a>
+        </li>
+        <li>
+          <a href="#sobre" class="nav-link">
+            <span class="nav-no" aria-hidden="true">02</span>
+            <span class="nav-label" data-i18n="nav_about">SOBRE</span>
+          </a>
+        </li>
+        <li>
+          <a href="#portfolio" class="nav-link">
+            <span class="nav-no" aria-hidden="true">03</span>
+            <span class="nav-label" data-i18n="nav_portfolio">PORTFÓLIO</span>
+          </a>
+        </li>
+        <li>
+          <a href="#servicos" class="nav-link">
+            <span class="nav-no" aria-hidden="true">04</span>
+            <span class="nav-label" data-i18n="nav_services">SERVIÇOS</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contato" class="nav-link">
+            <span class="nav-no" aria-hidden="true">05</span>
+            <span class="nav-label" data-i18n="nav_contact">CONTATO</span>
+          </a>
+        </li>
       </ul>
 
-      <button id="lang-btn" class="lang-switch" type="button" aria-label="Mudar idioma">PT</button>
+      <div class="nav-end">
+        <button id="lang-btn" class="lang-switch" type="button" data-lang="pt" aria-label="Idioma: Português (mudar para inglês)">
+          <span class="lang-opt" data-opt="pt">PT</span>
+          <span class="lang-opt" data-opt="en">EN</span>
+        </button>
+
+        <button class="mobile-toggle" id="mobile-menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <span class="nav-progress" aria-hidden="true"></span>
     </nav>
   </header>
 
@@ -583,6 +618,6 @@
     <p data-i18n="footer_line">TENSHO (テンショ) &mdash; YUJI (@OTENSHY)</p>
   </footer>
 
-  <script src="script.js?v=20261216-8"></script>
+  <script src="script.js?v=20261216-9"></script>
 </body>
 </html>
