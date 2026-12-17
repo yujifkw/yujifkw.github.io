@@ -714,6 +714,26 @@ img {
   font-weight: 700;
 }
 
+.about-inline-link {
+  color: var(--crimson);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 160ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .about-inline-link:hover {
+    color: var(--porcelain);
+  }
+}
+
+.about-inline-link:focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 .about-panel:not([hidden]) {
   animation: about-panel-in 200ms var(--ease-out);
 }
@@ -864,6 +884,17 @@ img {
   text-decoration: underline;
   text-underline-offset: 3px;
   transition: color 160ms var(--ease-out);
+}
+
+.proj-panel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  padding: 0 24px 16px 36px;
+}
+
+.proj-panel-links .proj-panel-link {
+  margin: 0;
 }
 
 @media (hover: hover) and (pointer: fine) {
