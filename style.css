@@ -1313,9 +1313,11 @@ img {
 
 .music-unlisted {
   margin-top: 14px;
-  padding: 18px 22px;
-  border: 1.5px dashed rgba(225, 29, 56, 0.6);
-  border-radius: 18px;
+  padding: 18px 20px 18px 22px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--crimson);
+  border-radius: 16px;
+  background: var(--bg-soft);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1327,7 +1329,7 @@ img {
   font-size: 0.95rem;
 }
 
-.music-unlisted span {
+.music-unlisted > div > span {
   font-size: 0.8rem;
   color: var(--muted);
 }
@@ -1340,18 +1342,22 @@ img {
   color: #ffffff;
   font-size: 0.8rem;
   font-weight: 800;
-  transition: transform 140ms var(--ease-out);
+  transition: transform 140ms var(--ease-out), background-color 160ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .unlisted-btn:hover {
+    background: var(--crimson-dark);
+  }
 }
 
 .unlisted-btn:active {
   transform: scale(0.97);
 }
 
-.unlisted-btn.is-soon {
-  background: transparent;
-  border: 1px solid var(--line);
-  color: var(--muted);
-  pointer-events: none;
+.unlisted-btn:focus-visible {
+  outline: 2px solid var(--porcelain);
+  outline-offset: 3px;
 }
 
 /* Ilustração & Design: immersive collage */
@@ -1532,6 +1538,10 @@ img {
 
 .quick-playlists > *:nth-child(5) {
   --stagger: 2;
+}
+
+.quick-playlists > *:nth-child(7) {
+  --stagger: 3;
 }
 
 .quick-playlists a {

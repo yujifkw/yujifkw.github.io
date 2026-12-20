@@ -6,10 +6,6 @@
 (() => {
   'use strict';
 
-  // Cole aqui o link da playlist não listada com todas as composições e letras.
-  // Enquanto estiver vazio, o botão aparece como "Em breve".
-  const UNLISTED_PLAYLIST_URL = '';
-
   const state = {
     lang: 'pt',
     portfolioCat: 'subtitles',
@@ -61,13 +57,13 @@
       ql_social: 'Social Media Design',
       ql_amv: 'Playlist de AMVs',
       ql_overlays: 'Stream Overlays',
+      ql_lyrics: 'Letras que escrevi',
       st_amor: 'oShaman · Legenda com tracking',
       st_convidado: 'oShaman · Legenda avançada',
       mus_1_role: 'Adaptações em português e músicas geek',
       mus_2_role: 'Músicas autorais',
-      unl_label: 'Todas as minhas composições e letras',
-      unl_note: 'Playlist não listada, reunindo tudo em um só lugar.',
-      unl_soon: 'Em breve',
+      unl_label: 'Letras que eu escrevi',
+      unl_note: 'Playlist com as músicas em que escrevi a letra, no todo ou em parte.',
       unl_open: 'Abrir playlist',
       design_title: 'Ilustração & Design',
       design_copy: 'Arte digital no Clip Studio Paint e peças gráficas para redes, como o flyer ao lado, do projeto Social Media Design.',
@@ -155,13 +151,13 @@
       ql_social: 'Social Media Design',
       ql_amv: 'AMV Playlist',
       ql_overlays: 'Stream Overlays',
+      ql_lyrics: 'Lyrics I wrote',
       st_amor: 'oShaman · Tracking subtitles',
       st_convidado: 'oShaman · Advanced subtitles',
       mus_1_role: 'Portuguese adaptations and geek songs',
       mus_2_role: 'Original songs',
-      unl_label: 'All my compositions and lyrics',
-      unl_note: 'An unlisted playlist gathering everything in one place.',
-      unl_soon: 'Coming soon',
+      unl_label: 'Lyrics I wrote',
+      unl_note: 'A playlist of songs where I wrote the lyrics, in full or in part.',
       unl_open: 'Open playlist',
       design_title: 'Illustration & Design',
       design_copy: 'Digital art in Clip Studio Paint and graphic pieces for social media, like the flyer beside it, from the Social Media Design project.',
@@ -226,6 +222,7 @@
       { url: 'https://www.youtube.com/@otenshy', label: 'YouTube @otenshy' },
       { url: 'https://www.youtube.com/@oGuriTrash', label: 'YouTube @oGuriTrash' },
       { url: 'https://open.spotify.com/artist/0VdDXC1iv29nNA0W8M0WiQ', label: 'Spotify' },
+      { url: 'https://www.youtube.com/playlist?list=PLezbC7hwVIdo', key: 'ql_lyrics' },
     ],
     design: [
       { url: 'https://www.behance.net/gallery/203866311/Ilustracoes', key: 'ql_ilustra' },
@@ -440,17 +437,6 @@
       .join('<span>/</span>');
   }
 
-  function initUnlisted() {
-    const a = document.getElementById('unlisted-link');
-    if (!a) return;
-    if (UNLISTED_PLAYLIST_URL) {
-      a.href = UNLISTED_PLAYLIST_URL;
-      a.classList.remove('is-soon');
-      a.removeAttribute('aria-disabled');
-      a.querySelector('span').setAttribute('data-i18n', 'unl_open');
-    }
-  }
-
   /* -------------------- ABOUT: TABS & PROJECT ACCORDION -------------------- */
   function initAboutTabs() {
     const tabs = Array.from(document.querySelectorAll('.about-tab'));
@@ -647,7 +633,6 @@
     initAboutTabs();
     initProjects();
     initNav();
-    initUnlisted();
     setStage(state.portfolioCat);
     renderPricing();
   });
