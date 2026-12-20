@@ -32,7 +32,7 @@
       about_subs: 'Faço <strong>legendas estilizadas para YouTube (CC/YTT)</strong>, com efeitos contextuais, tracking e legendas avançadas para clipes e músicas.',
       about_design: 'Crio <strong>design gráfico e ilustração digital</strong> para redes, marcas, capas e thumbnails.',
       about_code: 'Programo as ferramentas que uso no dia a dia. Lancei o <a class="about-inline-link" href="https://github.com/yujifkw/Aegisub-Tensho-Edition" target="_blank" rel="noopener noreferrer">Aegisub Tensho Edition</a>, meu build do Aegisub com prévia do YouTube e exportação YTT, além de projetos próprios como o MestrarRPG.',
-      about_paused_note: 'Edição/AMV e Stream Overlays estão pausados por enquanto, para focar em música, legendas e design/ilustração.',
+      about_paused_note: 'Stream Overlays estão pausados por enquanto; edição de vídeo/AMV está aberta, junto com música, legendas e design/ilustração.',
       about_work: 'O QUE ESTOU FAZENDO',
       proj_dev: 'EM DESENVOLVIMENTO',
       proj_open: 'CÓDIGO ABERTO',
@@ -49,7 +49,7 @@
       cat_subtitles: 'Legendas YouTube',
       cat_music: 'Composição & Música',
       cat_design: 'Ilustração & Design',
-      cat_archive: 'Edição & Overlays (Arquivo)',
+      cat_archive: 'Edição de Vídeo & Overlays',
       ql_all_cc: 'Legendas (Todas)',
       ql_en_cc: 'Legendas (EN)',
       ql_behance: 'Behance',
@@ -68,7 +68,7 @@
       design_title: 'Ilustração & Design',
       design_copy: 'Arte digital no Clip Studio Paint e peças gráficas para redes, como o flyer ao lado, do projeto Social Media Design.',
       design_link: 'Ver no Behance &nearr;',
-      arc_ribbon: 'Comissões pausadas · trabalhos de arquivo',
+      arc_ribbon: 'Edição de vídeo aberta · Stream Overlays pausados',
       arc_waka: 'GeekVibes · AMV avançado',
       arc_resenha: 'Geedix · AMV',
       arc_behance: 'Ver no Behance &nearr;',
@@ -83,12 +83,13 @@
       stab_subtitles: 'Legendas YouTube',
       stab_design: 'Flyers & Design',
       stab_music: 'Composição Musical',
-      stab_paused: 'Edição & Overlays (Pausado)',
+      stab_video: 'Edição de Vídeo',
+      stab_overlays: 'Overlays (Pausado)',
 
       contact_kicker: 'CONTATO',
       contact_title_1: 'Minhas',
       contact_title_2: 'redes',
-      contact_lead: 'Para orçamentos de legendas, composição de letras e melodias, flyers/thumbnails ou parcerias, é só chamar:',
+      contact_lead: 'Para orçamentos de legendas, edição de vídeo/AMV, composição de letras e melodias, flyers/thumbnails ou parcerias, é só chamar:',
       contact_socials: 'REDES SOCIAIS',
       copy_hint: '(clique p/ copiar)',
       channels_title: 'ONDE OUVIR MINHAS MÚSICAS',
@@ -126,7 +127,7 @@
       about_subs: 'I make <strong>stylized YouTube subtitles (CC/YTT)</strong> with contextual effects, tracking and advanced captions for clips and songs.',
       about_design: 'I do <strong>graphic design and digital illustration</strong> for social media, brands, covers and thumbnails.',
       about_code: 'I code the tools I use every day. I released <a class="about-inline-link" href="https://github.com/yujifkw/Aegisub-Tensho-Edition" target="_blank" rel="noopener noreferrer">Aegisub Tensho Edition</a>, my Aegisub build with a YouTube preview and YTT export, plus personal projects like MestrarRPG.',
-      about_paused_note: 'Video editing/AMV and Stream Overlays are on hold for now while I focus on music, subtitles and design/illustration.',
+      about_paused_note: 'Stream Overlays are on hold for now; video/AMV editing is open, alongside music, subtitles and design/illustration.',
       about_work: 'WHAT I’M WORKING ON',
       proj_dev: 'IN DEVELOPMENT',
       proj_open: 'OPEN SOURCE',
@@ -143,7 +144,7 @@
       cat_subtitles: 'YouTube Subtitles',
       cat_music: 'Songwriting & Music',
       cat_design: 'Illustration & Design',
-      cat_archive: 'Editing & Overlays (Archive)',
+      cat_archive: 'Video Editing & Overlays',
       ql_all_cc: 'All Subtitles',
       ql_en_cc: 'English Subtitles',
       ql_behance: 'Behance',
@@ -162,7 +163,7 @@
       design_title: 'Illustration & Design',
       design_copy: 'Digital art in Clip Studio Paint and graphic pieces for social media, like the flyer beside it, from the Social Media Design project.',
       design_link: 'View on Behance &nearr;',
-      arc_ribbon: 'Commissions paused · archive work',
+      arc_ribbon: 'Video editing open · Stream Overlays paused',
       arc_waka: 'GeekVibes · Advanced AMV',
       arc_resenha: 'Geedix · AMV',
       arc_behance: 'View on Behance &nearr;',
@@ -177,12 +178,13 @@
       stab_subtitles: 'YouTube Subtitles',
       stab_design: 'Flyers & Design',
       stab_music: 'Songwriting',
-      stab_paused: 'Editing & Overlays (Paused)',
+      stab_video: 'Video Editing',
+      stab_overlays: 'Overlays (Paused)',
 
       contact_kicker: 'CONTACT',
       contact_title_1: 'My',
       contact_title_2: 'socials',
-      contact_lead: 'For subtitle commissions, lyrics & melody composition, flyers/thumbnails or collaborations, reach out anytime:',
+      contact_lead: 'For subtitle commissions, video/AMV editing, lyrics & melody composition, flyers/thumbnails or collaborations, reach out anytime:',
       contact_socials: 'SOCIALS',
       copy_hint: '(click to copy)',
       channels_title: 'WHERE TO LISTEN TO MY MUSIC',
@@ -296,12 +298,12 @@
       },
     ],
 
-    paused: [
+    video: [
       {
-        title: L('AMV & Edição visual', 'AMV & Visual editing'), cumulative: true,
+        cumulative: true,
         tiers: [
           { name: L('AMV Básico', 'Basic AMV'), price: P('R$ 80', '$60', 'por minuto', 'per minute'),
-            add: [L('Color correction', 'Color correction'), L('Texto simples sincronizado', 'Simple synced text')],
+            add: [L('Edição AMV', 'AMV editing'), L('Correção de cor', 'Color correction'), L('Legendas estáticas simples, somente se solicitado', 'Simple static subtitles, only if requested')],
             samples: [S('Abismo', 'https://youtu.be/LOVnCZWVFgo?si=5MZTN5tioLTc0NV_')] },
           { name: L('AMV Avançado', 'Advanced AMV'), price: P('R$ 150', '$100', 'por minuto · refrão R$ 100', 'per minute · hook $75'),
             add: [L('Transições dinâmicas', 'Dynamic transitions'), L('Tipografia em movimento', 'Motion typography'), L('Máscaras', 'Masks')],
@@ -311,6 +313,9 @@
             samples: [] },
         ],
       },
+    ],
+
+    overlays: [
       {
         title: L('Stream Overlays', 'Stream Overlays'), cumulative: false,
         tiers: [
@@ -333,7 +338,7 @@
     const groups = pricing[state.serviceCat];
     if (!board || !groups) return;
     const d = i18n[state.lang];
-    const isPaused = state.serviceCat === 'paused';
+    const isPaused = state.serviceCat === 'overlays';
     let order = 0;
 
     board.classList.toggle('animate-in', animate);
