@@ -26,15 +26,22 @@
 <p>The app uses YouTube API Services. When you connect a channel, it accesses the channel's name, ID and picture, its list of videos (title, date, thumbnail, visibility) and the subtitles of the videos you open. The permission it asks for is <b>youtube.force-ssl</b>, the one YouTube requires for managing subtitles.</p>
 <ul>
 <li><b>Use:</b> only to show your videos and to manage subtitles when you ask.</li>
-<li><b>Where it goes:</b> the app talks directly to Google from your computer. Your Google data and your Google authorization are not sent to us or to anyone else.</li>
+<li><b>Where it goes:</b> the app talks directly to Google from your computer. The only exception is approval links, explained below. We do not pass your Google data to anyone else.</li>
 <li><b>What is stored:</b> the authorization, the channel's name, ID and picture address, and any channels and videos you add to the list, in a file on your computer encrypted with your Windows account. When you rename a subtitle, a backup copy also stays on your computer.</li>
 <li><b>What we never do:</b> sell this data, use it for ads, or use it to train AI models.</li>
 </ul>
 <p>The app's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google's own handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>Approval links</h2>
+<p>A subtitler can send a link asking the owner of another channel for access. In that case our server takes part:</p>
+<ul>
+<li><b>If you ask for access:</b> your app sends our server a temporary Google authorization, used once to confirm which channel is yours and not stored. Your channel's name, ID, handle and picture are kept while the link is active, and anyone who opens the link sees them.</li>
+<li><b>If you approve a request:</b> our server receives your Google authorization, checks your channel's name, and encrypts the authorization so that only the app of the person who asked can open it. It is deleted from the server when that app receives it, or after 7 days. From then on it is stored on that person's computer, and that person can see your videos, including private ones, and manage your subtitles.</li>
+<li><b>Afterwards:</b> Google requires the authorization to be renewed about every hour of use. The renewal passes through our server, which does not store it. Videos and subtitles never pass through it.</li>
+</ul>
 <h2>How to remove access and delete the data</h2>
 <ul>
 <li>In the app, open YouTube subtitles, pick the channel and click <b>Disconnect</b>. This cancels the authorization at Google and deletes it from your computer.</li>
-<li>You can also remove the app at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+<li>You can also remove the app, including access you approved through a link, at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
 <li>To erase everything else, including backups, delete the folder <b>%LOCALAPPDATA%\TenshoEdition\youtube</b>.</li>
 </ul>
 <h2>Paid tools and translator</h2>
@@ -55,15 +62,22 @@
 <p>O app usa os Serviços de API do YouTube. Quando você conecta um canal, ele acessa o nome, o ID e a foto do canal, a lista de vídeos (título, data, miniatura, visibilidade) e as legendas dos vídeos que você abrir. A permissão pedida é a <b>youtube.force-ssl</b>, que o YouTube exige para gerenciar legendas.</p>
 <ul>
 <li><b>Uso:</b> só para mostrar seus vídeos e gerenciar legendas quando você pedir.</li>
-<li><b>Para onde vai:</b> o app fala direto com o Google, do seu computador. Os seus dados e a sua autorização do Google não são enviados para nós nem para mais ninguém.</li>
+<li><b>Para onde vai:</b> o app fala direto com o Google, do seu computador. A única exceção são os links de aprovação, explicados abaixo. Não repassamos os seus dados do Google para mais ninguém.</li>
 <li><b>O que fica guardado:</b> a autorização, o nome, o ID e o endereço da foto do canal, e os canais e vídeos que você adicionar à lista, num arquivo no seu computador, cifrado com a sua conta do Windows. Ao renomear uma legenda, uma cópia de segurança também fica no seu computador.</li>
 <li><b>O que nunca fazemos:</b> vender esses dados, usá-los em anúncios ou para treinar modelos de IA.</li>
 </ul>
 <p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. O que o Google faz com os seus dados está na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<h2>Links de aprovação</h2>
+<p>Um legendista pode mandar um link pedindo acesso ao dono de outro canal. Nesse caso, o nosso servidor participa:</p>
+<ul>
+<li><b>Se você pede acesso:</b> o seu app envia ao nosso servidor uma autorização temporária do Google, usada uma vez para confirmar qual canal é o seu, e que não é guardada. O nome, o ID, o @ e a foto do seu canal ficam guardados enquanto o link estiver ativo, e quem abrir o link os vê.</li>
+<li><b>Se você aprova um pedido:</b> o nosso servidor recebe a sua autorização do Google, confere o nome do seu canal e cifra a autorização de um jeito que só o app de quem pediu consegue abrir. Ela é apagada do servidor quando esse app a recebe, ou depois de 7 dias. A partir daí, fica guardada no computador dessa pessoa, que pode ver os seus vídeos, inclusive os privados, e gerenciar as suas legendas.</li>
+<li><b>Depois disso:</b> o Google exige renovar a autorização a cada hora de uso, mais ou menos. A renovação passa pelo nosso servidor, que não a guarda. Os vídeos e as legendas nunca passam por ele.</li>
+</ul>
 <h2>Como tirar o acesso e apagar os dados</h2>
 <ul>
 <li>No app, abra Legendas do YouTube, escolha o canal e clique em <b>Desconectar</b>. Isso cancela a autorização no Google e a apaga do seu computador.</li>
-<li>Você também pode remover o app em <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+<li>Você também pode remover o app, inclusive um acesso que aprovou por link, em <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
 <li>Para apagar todo o resto, inclusive as cópias de segurança, exclua a pasta <b>%LOCALAPPDATA%\TenshoEdition\youtube</b>.</li>
 </ul>
 <h2>Ferramentas pagas e tradutor</h2>
