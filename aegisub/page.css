@@ -1,0 +1,19 @@
+/* Páginas do Aegisub Tensho Edition (início, privacidade, termos). Cores e fontes do portfólio. */
+:root { --bg: #0a0a0c; --line: #272730; --text: #f4f2ee; --dim: #c9c5bc; --red: #ff5a70; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--dim); font: 400 16px/1.65 Montserrat, system-ui, sans-serif; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 72px; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+header .brand { display: flex; align-items: center; gap: 12px; margin-right: auto; color: var(--text); font-weight: 700; text-decoration: none; }
+header img { width: 48px; height: 48px; }
+h1, h2 { color: var(--text); font-family: Poppins, Montserrat, sans-serif; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 32px; margin: 40px 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, ul { margin: 0 0 14px; } ul { padding-left: 20px; } li { margin-bottom: 6px; }
+b { color: var(--text); font-weight: 600; }
+a { color: var(--red); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.date { font-size: 14px; }
+section + section { margin-top: 64px; border-top: 1px solid var(--line); }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; }
+@media (max-width: 560px) { header .brand { flex: 1 0 100%; } h1 { font-size: 27px; } }
