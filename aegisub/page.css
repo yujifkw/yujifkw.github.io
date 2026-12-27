@@ -17,12 +17,3 @@ a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 section + section { margin-top: 64px; border-top: 1px solid var(--line); }
 footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; }
 @media (max-width: 560px) { header .brand { flex: 1 0 100%; } h1 { font-size: 27px; } }
-/* aprovação */
-button { font: inherit; cursor: pointer; }
-button.link { padding: 0; border: 0; background: none; color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
-button.cta { padding: 12px 24px; border: 0; border-radius: 8px; background: #e11d38; color: #fff; font-weight: 700; }
-button.cta:active { transform: scale(.98); }
-button:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
-.who { display: flex; align-items: center; gap: 14px; width: fit-content; max-width: 100%; margin: 0 0 14px; padding: 12px 20px 12px 12px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; overflow-wrap: anywhere; }
-.who img { flex: none; border-radius: 50%; }
-.who small { display: block; color: var(--dim); font-size: 14px; }

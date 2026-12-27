@@ -1,27 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Approve subtitle access - Aegisub Tensho Edition</title>
-  <meta name="description" content="Let a subtitler manage the subtitles of your YouTube channel with Aegisub Tensho Edition." />
+  <title>Aprovar acesso às legendas - Aegisub Tensho Edition</title>
+  <meta name="description" content="Libere as legendas do seu canal do YouTube para quem legenda os seus vídeos." />
+  <meta property="og:title" content="Aprovar acesso às legendas" />
+  <meta property="og:description" content="Libere as legendas do seu canal do YouTube para quem legenda os seus vídeos." />
+  <meta property="og:image" content="https://yujifkw.github.io/aegisub/logo.png" />
+  <meta name="theme-color" content="#0a0a0c" />
   <meta name="robots" content="noindex" />
   <meta name="referrer" content="no-referrer" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://*.ggpht.com https://*.googleusercontent.com; connect-src https://br-spring-union-bbz3rvx2-tenshoauth.compute.c-15.us-east-1.aws.neon.tech; base-uri 'none'; form-action 'none'" />
   <link rel="icon" type="image/png" href="../logo.png" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@700&display=swap" />
-  <link rel="stylesheet" href="../page.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@700&display=swap" />
+  <link rel="stylesheet" href="approve.css" />
 </head>
 <body>
-  <div class="wrap">
+  <div class="art" aria-hidden="true"><img src="art.webp" alt="" width="900" height="900" /></div>
+  <div class="side">
     <header>
-      <a class="brand" href="../"><img src="../logo.png" alt="" width="48" height="48" />Aegisub Tensho Edition</a>
-      <a href="../privacy/">Privacy</a>
-      <a href="../terms/">Terms</a>
-      <button type="button" class="link" id="lang"></button>
+      <a class="brand" href="../"><img src="../logo.png" alt="" width="40" height="40" />Aegisub Tensho Edition</a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="pt" lang="pt-BR" aria-label="Português">PT</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+      </div>
     </header>
     <main id="main" aria-live="polite"></main>
-    <footer>Aegisub Tensho Edition is made by Tensho (<a href="https://x.com/otenshy">@otenshy</a>). It is not affiliated with or endorsed by Google or YouTube.</footer>
+    <footer id="foot"></footer>
   </div>
   <script src="approve.js"></script>
 </body>
